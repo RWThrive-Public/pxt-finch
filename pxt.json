@@ -1,7 +1,7 @@
 {
     "name": "pxt-finch",
     "version": "0.0.6",
-    "description": "Blocks for the Finch Robot 2.0 from BirdBrain Technologies. Drive and turn, control the beak and tail lights, and read the Finch's sensors.",
+    "description": "Blocks for the Finch Robot 2.0 from CreXo. Drive and turn, control the beak and tail lights, and read the Finch's sensors.",
     "dependencies": {
         "core": "*"
     },
